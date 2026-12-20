@@ -1,0 +1,13 @@
+{
+    "workbench.editor.autoLockGroups": {
+        "jetski.settingsEditor": true,
+        "antigravity.artifactsEditorInput": true,
+        "workbench.editors.gettingStartedInput": true,
+        "repl": true,
+        "workbench.editorinputs.searchEditorInput": true,
+        "workbench.editor.chatSession": true,
+        "antigravity.artifactEditor": true,
+        "workbench.input.interactive": true,
+        "mainThreadWebview-markdown.preview": true
+    }
+}
